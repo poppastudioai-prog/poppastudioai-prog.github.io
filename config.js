@@ -9,7 +9,7 @@ window.POPPA = {
   },
   instagramDM: "https://ig.me/m/poppastudio.ai",
   whatsapp: "",    // numero in formato internazionale senza +, es. 393331234567
-  email: ""
+  email: "poppastudio.ai@gmail.com"
 };
 document.addEventListener("DOMContentLoaded", function () {
   var c = window.POPPA;
