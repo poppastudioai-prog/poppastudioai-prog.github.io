@@ -5,7 +5,8 @@ window.POPPA = {
     crescita: "",  // link Stripe pacchetto CRESCITA
     premium: "",   // link Stripe pacchetto PREMIUM
     reel: "",      // link Stripe reel singolo
-    spot: ""       // link Stripe spot AI singolo
+    spot: "",      // link Stripe spot AI singolo
+    drop: ""       // link Stripe pacchetto Drop
   },
   instagramDM: "https://ig.me/m/poppastudio.ai",
   whatsapp: "",    // numero in formato internazionale senza +, es. 393331234567
